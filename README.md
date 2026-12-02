@@ -89,11 +89,11 @@ trading systems · data stories · AI tooling
 <!--row:markets-->
 <tr>
 <td width="130"><code>markets</code></td>
-<td><img alt="XAUUSD $3,638.09 ▼ 0.03%" src="https://img.shields.io/badge/XAUUSD-%243%2C638.09%20%E2%96%BC%200.03%25-FF00CC?style=flat-square&amp;labelColor=0D0221" />&nbsp;<img alt="BTCUSD $60,219 ▲ 0.24%" src="https://img.shields.io/badge/BTCUSD-%2460%2C219%20%E2%96%B2%200.24%25-00FFCC?style=flat-square&amp;labelColor=0D0221" /></td>
+<td><img alt="XAUUSD $3,592.22 ▼ 1.29%" src="https://img.shields.io/badge/XAUUSD-%243%2C592.22%20%E2%96%BC%201.29%25-FF00CC?style=flat-square&amp;labelColor=0D0221" />&nbsp;<img alt="BTCUSD $59,881 ▼ 1.01%" src="https://img.shields.io/badge/BTCUSD-%2459%2C881%20%E2%96%BC%201.01%25-FF00CC?style=flat-square&amp;labelColor=0D0221" /></td>
 </tr>
 </table>
 
-<sub>last sync &middot; 01 Dec 2026 &middot; 16:41 GMT+10</sub>
+<sub>last sync &middot; 02 Dec 2026 &middot; 14:07 GMT+10</sub>
 
 <!-- NOW:END -->
 
