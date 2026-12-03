@@ -84,16 +84,16 @@ trading systems · data stories · AI tooling
 <!--row:weather-->
 <tr>
 <td width="130"><code>port moresby</code></td>
-<td>25&deg;C &middot; drizzle &middot; 95% RH &middot; wind 4 km/h</td>
+<td>31&deg;C &middot; clear sky &middot; 67% RH &middot; wind 20 km/h</td>
 </tr>
 <!--row:markets-->
 <tr>
 <td width="130"><code>markets</code></td>
-<td><img alt="XAUUSD $3,592.22 ▼ 1.29%" src="https://img.shields.io/badge/XAUUSD-%243%2C592.22%20%E2%96%BC%201.29%25-FF00CC?style=flat-square&amp;labelColor=0D0221" />&nbsp;<img alt="BTCUSD $59,881 ▼ 1.01%" src="https://img.shields.io/badge/BTCUSD-%2459%2C881%20%E2%96%BC%201.01%25-FF00CC?style=flat-square&amp;labelColor=0D0221" /></td>
+<td><img alt="XAUUSD $3,667.77 ▲ 1.82%" src="https://img.shields.io/badge/XAUUSD-%243%2C667.77%20%E2%96%B2%201.82%25-00FFCC?style=flat-square&amp;labelColor=0D0221" />&nbsp;<img alt="BTCUSD $59,340 ▼ 0.90%" src="https://img.shields.io/badge/BTCUSD-%2459%2C340%20%E2%96%BC%200.90%25-FF00CC?style=flat-square&amp;labelColor=0D0221" /></td>
 </tr>
 </table>
 
-<sub>last sync &middot; 02 Dec 2026 &middot; 14:07 GMT+10</sub>
+<sub>last sync &middot; 03 Dec 2026 &middot; 14:09 GMT+10</sub>
 
 <!-- NOW:END -->
 
