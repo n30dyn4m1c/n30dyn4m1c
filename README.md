@@ -74,26 +74,26 @@ trading systems · data stories · AI tooling
 <!--row:exploring-->
 <tr>
 <td width="130"><code>currently exploring</code></td>
-<td>Canon DSLR raw photo editing with DarkTable MCP and DeepSeek v4.1 Flash Free on OpenCode <sub>since 19 Nov</sub><br />Darktable MCP with OpenCode DeepSeek v4.1 Flash Free <sub>since 19 Nov</sub><br />Fable 5.2 in Plan Mode <sub>since 19 Nov</sub><br />Preparing Fable 5.2 prompts using Grok skills <sub>since 19 Nov</sub><br />Multiple Gemini Skills used in chat <sub>since 19 Nov</sub><br />Copying Gemini Skills to Grok Skills and Optimizing for Accuracy <sub>since 14 Nov</sub><br />Migrating Gemini Gems to Skills <sub>since 13 Nov</sub><br />Fable 5.2 <sub>since 10 Nov</sub></td>
+<td>Gemini 4 Neon <sub>since 10 Dec</sub><br />Antigravity <sub>since 10 Dec</sub><br />Gemini Swarms <sub>since 10 Dec</sub></td>
 </tr>
 <!--row:explored-->
 <tr>
 <td width="130"><code>previously explored</code></td>
-<td><details><summary>24 entries &middot; 22 Aug &ndash; 10 Nov</summary>Liquid AI LFM3 <sub>29 Oct &ndash; 10 Nov</sub> &middot; Qwen uncensored local models: JOSIEFIED-Qwen3-8B, Huihui-Qwen3.5-9B <sub>21 Oct &ndash; 10 Nov</sub> &middot; OpenCode free models: DeepSeek v4.1-Flash-Free and GLM 5.3-Flash-Free <sub>21 Oct &ndash; 10 Nov</sub> &middot; DeepSeek V4.1 Flash 1017 <sub>18 Oct &ndash; 10 Nov</sub> &middot; Claude in Google Docs <sub>18 Oct &ndash; 10 Nov</sub> &middot; Opus 5.5 optimizing PC <sub>18 Oct &ndash; 10 Nov</sub> &middot; Sonnet 5.5 <sub>12 Oct &ndash; 18 Oct</sub> &middot; Claude Projects <sub>12 Oct &ndash; 18 Oct</sub> &middot; Speech Feedback Loops <sub>12 Oct &ndash; 18 Oct</sub> &middot; Grok Voice Mode <sub>12 Oct &ndash; 18 Oct</sub> &middot; Claude Opus 5.5 <sub>23 Sep &ndash; 12 Oct</sub> &middot; MT5 Unraided Liquidity Indicator <sub>23 Sep &ndash; 12 Oct</sub> &middot; Pen and Paper Journaling <sub>23 Sep &ndash; 12 Oct</sub> &middot; OpenRouter <sub>28 Aug &ndash; 23 Sep</sub> &middot; GLM 5.3 Flash <sub>28 Aug &ndash; 23 Sep</sub> &middot; TikTok Studio Live <sub>28 Aug &ndash; 23 Sep</sub> &middot; Scrollytelling <sub>28 Aug &ndash; 23 Sep</sub> &middot; Claude Code Routines <sub>28 Aug &ndash; 23 Sep</sub> &middot; Market Profile MT5 Indicator <sub>28 Aug &ndash; 23 Sep</sub> &middot; Kimi K3 <sub>24 Aug &ndash; 28 Aug</sub> &middot; Ox Alpha <sub>24 Aug &ndash; 28 Aug</sub> &middot; DeepSeek Harness <sub>24 Aug &ndash; 28 Aug</sub> &middot; DeepSeek V4-Flash <sub>22 Aug &ndash; 28 Aug</sub> &middot; OpenCode <sub>22 Aug &ndash; 28 Aug</sub></details></td>
+<td><details><summary>32 entries &middot; 22 Aug &ndash; 10 Dec</summary>Canon DSLR raw photo editing with DarkTable MCP and DeepSeek v4.1 Flash Free on OpenCode <sub>19 Nov &ndash; 10 Dec</sub> &middot; Darktable MCP with OpenCode DeepSeek v4.1 Flash Free <sub>19 Nov &ndash; 10 Dec</sub> &middot; Fable 5.2 in Plan Mode <sub>19 Nov &ndash; 10 Dec</sub> &middot; Preparing Fable 5.2 prompts using Grok skills <sub>19 Nov &ndash; 10 Dec</sub> &middot; Multiple Gemini Skills used in chat <sub>19 Nov &ndash; 10 Dec</sub> &middot; Copying Gemini Skills to Grok Skills and Optimizing for Accuracy <sub>14 Nov &ndash; 10 Dec</sub> &middot; Migrating Gemini Gems to Skills <sub>13 Nov &ndash; 10 Dec</sub> &middot; Fable 5.2 <sub>10 Nov &ndash; 10 Dec</sub> &middot; Liquid AI LFM3 <sub>29 Oct &ndash; 10 Nov</sub> &middot; Qwen uncensored local models: JOSIEFIED-Qwen3-8B, Huihui-Qwen3.5-9B <sub>21 Oct &ndash; 10 Nov</sub> &middot; OpenCode free models: DeepSeek v4.1-Flash-Free and GLM 5.3-Flash-Free <sub>21 Oct &ndash; 10 Nov</sub> &middot; DeepSeek V4.1 Flash 1017 <sub>18 Oct &ndash; 10 Nov</sub> &middot; Claude in Google Docs <sub>18 Oct &ndash; 10 Nov</sub> &middot; Opus 5.5 optimizing PC <sub>18 Oct &ndash; 10 Nov</sub> &middot; Sonnet 5.5 <sub>12 Oct &ndash; 18 Oct</sub> &middot; Claude Projects <sub>12 Oct &ndash; 18 Oct</sub> &middot; Speech Feedback Loops <sub>12 Oct &ndash; 18 Oct</sub> &middot; Grok Voice Mode <sub>12 Oct &ndash; 18 Oct</sub> &middot; Claude Opus 5.5 <sub>23 Sep &ndash; 12 Oct</sub> &middot; MT5 Unraided Liquidity Indicator <sub>23 Sep &ndash; 12 Oct</sub> &middot; Pen and Paper Journaling <sub>23 Sep &ndash; 12 Oct</sub> &middot; OpenRouter <sub>28 Aug &ndash; 23 Sep</sub> &middot; GLM 5.3 Flash <sub>28 Aug &ndash; 23 Sep</sub> &middot; TikTok Studio Live <sub>28 Aug &ndash; 23 Sep</sub> &middot; Scrollytelling <sub>28 Aug &ndash; 23 Sep</sub> &middot; Claude Code Routines <sub>28 Aug &ndash; 23 Sep</sub> &middot; Market Profile MT5 Indicator <sub>28 Aug &ndash; 23 Sep</sub> &middot; Kimi K3 <sub>24 Aug &ndash; 28 Aug</sub> &middot; Ox Alpha <sub>24 Aug &ndash; 28 Aug</sub> &middot; DeepSeek Harness <sub>24 Aug &ndash; 28 Aug</sub> &middot; DeepSeek V4-Flash <sub>22 Aug &ndash; 28 Aug</sub> &middot; OpenCode <sub>22 Aug &ndash; 28 Aug</sub></details></td>
 </tr>
 <!--row:weather-->
 <tr>
 <td width="130"><code>port moresby</code></td>
-<td>31&deg;C &middot; partly cloudy &middot; 63% RH &middot; wind 4 km/h</td>
+<td>31&deg;C &middot; overcast &middot; 66% RH &middot; wind 13 km/h</td>
 </tr>
 <!--row:markets-->
 <tr>
 <td width="130"><code>markets</code></td>
-<td><img alt="XAUUSD $3,818.59 ▲ 1.23%" src="https://img.shields.io/badge/XAUUSD-%243%2C818.59%20%E2%96%B2%201.23%25-00FFCC?style=flat-square&amp;labelColor=0D0221" />&nbsp;<img alt="BTCUSD $50,259 ▲ 5.81%" src="https://img.shields.io/badge/BTCUSD-%2450%2C259%20%E2%96%B2%205.81%25-00FFCC?style=flat-square&amp;labelColor=0D0221" /></td>
+<td><img alt="XAUUSD $3,787.15 ▲ 0.40%" src="https://img.shields.io/badge/XAUUSD-%243%2C787.15%20%E2%96%B2%200.40%25-00FFCC?style=flat-square&amp;labelColor=0D0221" />&nbsp;<img alt="BTCUSD $49,128 ▲ 4.79%" src="https://img.shields.io/badge/BTCUSD-%2449%2C128%20%E2%96%B2%204.79%25-00FFCC?style=flat-square&amp;labelColor=0D0221" /></td>
 </tr>
 </table>
 
-<sub>last sync &middot; 10 Dec 2026 &middot; 09:13 GMT+10</sub>
+<sub>last sync &middot; 10 Dec 2026 &middot; 13:28 GMT+10</sub>
 
 <!-- NOW:END -->
 
