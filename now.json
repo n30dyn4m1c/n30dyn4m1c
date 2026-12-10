@@ -1,15 +1,18 @@
 {
   "exploring": [
-    { "name": "Canon DSLR raw photo editing with DarkTable MCP and DeepSeek v4.1 Flash Free on OpenCode", "since": "2026-11-19" },
-    { "name": "Darktable MCP with OpenCode DeepSeek v4.1 Flash Free", "since": "2026-11-19" },
-    { "name": "Fable 5.2 in Plan Mode", "since": "2026-11-19" },
-    { "name": "Preparing Fable 5.2 prompts using Grok skills", "since": "2026-11-19" },
-    { "name": "Multiple Gemini Skills used in chat", "since": "2026-11-19" },
-    { "name": "Migrating Gemini Gems to Skills", "since": "2026-11-13" },
-    { "name": "Fable 5.2", "since": "2026-11-10" },
-    { "name": "Copying Gemini Skills to Grok Skills and Optimizing for Accuracy", "since": "2026-11-14" }
+    { "name": "Gemini 4 Neon", "since": "2026-12-10" },
+    { "name": "Antigravity", "since": "2026-12-10" },
+    { "name": "Gemini Swarms", "since": "2026-12-10" }
   ],
   "explored": [
+    { "name": "Canon DSLR raw photo editing with DarkTable MCP and DeepSeek v4.1 Flash Free on OpenCode", "since": "2026-11-19", "until": "2026-12-10" },
+    { "name": "Darktable MCP with OpenCode DeepSeek v4.1 Flash Free", "since": "2026-11-19", "until": "2026-12-10" },
+    { "name": "Fable 5.2 in Plan Mode", "since": "2026-11-19", "until": "2026-12-10" },
+    { "name": "Preparing Fable 5.2 prompts using Grok skills", "since": "2026-11-19", "until": "2026-12-10" },
+    { "name": "Multiple Gemini Skills used in chat", "since": "2026-11-19", "until": "2026-12-10" },
+    { "name": "Migrating Gemini Gems to Skills", "since": "2026-11-13", "until": "2026-12-10" },
+    { "name": "Fable 5.2", "since": "2026-11-10", "until": "2026-12-10" },
+    { "name": "Copying Gemini Skills to Grok Skills and Optimizing for Accuracy", "since": "2026-11-14", "until": "2026-12-10" },
     { "name": "DeepSeek V4.1 Flash 1017", "since": "2026-10-18", "until": "2026-11-10" },
     { "name": "Claude in Google Docs", "since": "2026-10-18", "until": "2026-11-10" },
     { "name": "Opus 5.5 optimizing PC", "since": "2026-10-18", "until": "2026-11-10" },
