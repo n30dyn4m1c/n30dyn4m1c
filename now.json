@@ -1,5 +1,8 @@
 {
   "exploring": [
+    { "name": "Gemini 4 Neon", "since": "2026-12-10" },
+    { "name": "Antigravity", "since": "2026-12-10" },
+    { "name": "Gemini Swarms", "since": "2026-12-10" },
     { "name": "Canon DSLR raw photo editing with DarkTable MCP and DeepSeek v4.1 Flash Free on OpenCode", "since": "2026-11-19" },
     { "name": "Darktable MCP with OpenCode DeepSeek v4.1 Flash Free", "since": "2026-11-19" },
     { "name": "Fable 5.2 in Plan Mode", "since": "2026-11-19" },
