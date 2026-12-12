@@ -74,7 +74,7 @@ trading systems · data stories · AI tooling
 <!--row:exploring-->
 <tr>
 <td width="130"><code>currently exploring</code></td>
-<td>Gemini 4 Neon <sub>since 10 Dec</sub><br />Antigravity <sub>since 10 Dec</sub><br />Gemini Swarms <sub>since 10 Dec</sub></td>
+<td>Gemini Tasks <sub>since 12 Dec</sub><br />Google Colab <sub>since 12 Dec</sub><br />Gemini 4 Neon <sub>since 10 Dec</sub><br />Antigravity <sub>since 10 Dec</sub><br />Gemini Swarms <sub>since 10 Dec</sub></td>
 </tr>
 <!--row:explored-->
 <tr>

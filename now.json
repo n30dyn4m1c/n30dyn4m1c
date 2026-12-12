@@ -1,5 +1,7 @@
 {
   "exploring": [
+    { "name": "Gemini Tasks", "since": "2026-12-12" },
+    { "name": "Google Colab", "since": "2026-12-12" },
     { "name": "Gemini 4 Neon", "since": "2026-12-10" },
     { "name": "Antigravity", "since": "2026-12-10" },
     { "name": "Gemini Swarms", "since": "2026-12-10" }
