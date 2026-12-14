@@ -138,24 +138,24 @@ trading systems · data stories · AI tooling
 
 <table>
 <tr>
-<td width="90"><code>13 Oct</code></td>
-<td><a href="https://medium.com/@neomalesa/speaking-and-hearing-mathematics-the-missing-channels-in-advanced-maths-2cab5c777651">Speaking and Hearing Mathematics: The Missing Channels in Advanced Maths</a></td>
+<td width="90"><code>08 May</code></td>
+<td><a href="https://medium.com/@neomalesa/rabbit-hole-explorer-a-7-level-recursive-depth-engine-for-gemini-7c91e7fc48bc">Rabbit Hole Explorer: A 7-Level Recursive Depth Engine for Gemini</a></td>
 </tr>
 <tr>
-<td width="90"><code>25 Sep</code></td>
-<td><a href="https://medium.com/@neomalesa/voting-technology-is-a-stack-not-a-product-44abc9fa70fd">Voting Technology Is a Stack, Not a Product</a></td>
+<td width="90"><code>07 May</code></td>
+<td><a href="https://medium.com/@neomalesa/ichimoku-h4-to-m1-alignment-ea-for-xauusd-design-logic-and-live-testing-bf2b3dcef5ea">Ichimoku H4-to-M1 Alignment EA for XAUUSD — Design, Logic, and Live Testing</a></td>
 </tr>
 <tr>
-<td width="90"><code>22 Sep</code></td>
-<td><a href="https://medium.com/@neomalesa/the-great-southland-of-the-holy-spirit-origin-context-and-historiographical-evolution-6a81cf482765">The Great Southland of the Holy Spirit: Origin, Context, and Historiographical Evolution</a></td>
+<td width="90"><code>07 May</code></td>
+<td><a href="https://medium.com/@neomalesa/how-i-automated-my-network-login-on-linux-mint-using-python-and-systemd-7030d98fb2b1">How I Automated My Network Login on Linux Mint Using Python and Systemd</a></td>
 </tr>
 <tr>
-<td width="90"><code>22 Sep</code></td>
-<td><a href="https://medium.com/@neomalesa/the-ocean-knows-first-what-i-learned-about-el-ni%C3%B1o-while-building-this-project-d6fde9b6981e">The Ocean Knows First: What I Learned About El Niño While Building This Project</a></td>
+<td width="90"><code>19 Apr</code></td>
+<td><a href="https://medium.com/@neomalesa/trading-script-for-marking-yesterdays-and-last-week-s-highs-and-lows-01a660fa01a8">Trading Script for Marking Yesterday’s and Last Week’s Highs and Lows</a></td>
 </tr>
 <tr>
-<td width="90"><code>29 Jul</code></td>
-<td><a href="https://medium.com/@neomalesa/a-short-history-of-ict-regulation-in-papua-new-guinea-85e68a25d49d">A Short History of ICT Regulation in Papua New Guinea</a></td>
+<td width="90"><code>09 Apr</code></td>
+<td><a href="https://medium.com/@neomalesa/i-coded-my-first-simple-trading-bot-with-the-help-of-chatgpt-6638ddb1ddd7">I Coded my First Simple Trading Bot with the Help of ChatGPT</a></td>
 </tr>
 </table>
 
