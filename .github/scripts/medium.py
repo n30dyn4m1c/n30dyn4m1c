@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Daily check of the Medium feed: update README only when new articles exist."""
+"""Daily check of the Medium feed: keep README in sync with published articles."""
 import html
 import os
 import re
@@ -26,14 +26,9 @@ def feed_items(limit=5):
     for it in root.findall(".//item")[:limit]:
         title = (it.findtext("title") or "untitled").strip()
         link = (it.findtext("link") or "#").split("?")[0]
-        date = " ".join((it.findtext("pubDate") or "").split()[1:3])
+        date = " ".join((it.findtext("pubDate") or "").split()[1:4])
         items.append({"title": title, "link": link, "date": date})
     return items
-
-
-def latest_in_readme(block):
-    m = re.search(r'<td><a href="[^"]*">(.*?)</a></td>', block, re.S)
-    return html.unescape(m.group(1)) if m else None
 
 
 def build_block(items):
@@ -44,7 +39,7 @@ def build_block(items):
     for it in items:
         lines.append(
             "<tr>\n"
-            f'<td width="90"><code>{html.escape(it["date"])}</code></td>\n'
+            f'<td width="130"><code>{html.escape(it["date"])}</code></td>\n'
             f'<td><a href="{html.escape(it["link"], quote=True)}">{html.escape(it["title"])}</a></td>\n'
             "</tr>"
         )
@@ -63,14 +58,14 @@ def main():
     a = text.index(START)
     b = text.index(END)
     block = text[a + len(START):b]
-    if items and latest_in_readme(block) == items[0]["title"]:
-        print("no new articles")
-        return
     new_block = build_block(items)
+    if block.strip() == new_block.strip():
+        print("no changes")
+        return
     new_text = text[: a + len(START)] + "\n\n" + new_block + "\n\n" + text[b:]
     with open(README, "w", encoding="utf-8") as f:
         f.write(new_text)
-    print("README updated with new articles")
+    print("README updated from Medium feed")
 
 
 if __name__ == "__main__":

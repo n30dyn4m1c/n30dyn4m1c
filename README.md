@@ -138,23 +138,23 @@ trading systems · data stories · AI tooling
 
 <table>
 <tr>
-<td width="90"><code>08 May</code></td>
+<td width="130"><code>08 May 2026</code></td>
 <td><a href="https://medium.com/@neomalesa/rabbit-hole-explorer-a-7-level-recursive-depth-engine-for-gemini-7c91e7fc48bc">Rabbit Hole Explorer: A 7-Level Recursive Depth Engine for Gemini</a></td>
 </tr>
 <tr>
-<td width="90"><code>07 May</code></td>
+<td width="130"><code>07 May 2026</code></td>
 <td><a href="https://medium.com/@neomalesa/ichimoku-h4-to-m1-alignment-ea-for-xauusd-design-logic-and-live-testing-bf2b3dcef5ea">Ichimoku H4-to-M1 Alignment EA for XAUUSD — Design, Logic, and Live Testing</a></td>
 </tr>
 <tr>
-<td width="90"><code>07 May</code></td>
+<td width="130"><code>07 May 2026</code></td>
 <td><a href="https://medium.com/@neomalesa/how-i-automated-my-network-login-on-linux-mint-using-python-and-systemd-7030d98fb2b1">How I Automated My Network Login on Linux Mint Using Python and Systemd</a></td>
 </tr>
 <tr>
-<td width="90"><code>19 Apr</code></td>
+<td width="130"><code>19 Apr 2024</code></td>
 <td><a href="https://medium.com/@neomalesa/trading-script-for-marking-yesterdays-and-last-week-s-highs-and-lows-01a660fa01a8">Trading Script for Marking Yesterday’s and Last Week’s Highs and Lows</a></td>
 </tr>
 <tr>
-<td width="90"><code>09 Apr</code></td>
+<td width="130"><code>09 Apr 2024</code></td>
 <td><a href="https://medium.com/@neomalesa/i-coded-my-first-simple-trading-bot-with-the-help-of-chatgpt-6638ddb1ddd7">I Coded my First Simple Trading Bot with the Help of ChatGPT</a></td>
 </tr>
 </table>
