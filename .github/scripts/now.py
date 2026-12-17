@@ -216,22 +216,27 @@ def comedian(item):
     return f"{name} &mdash; {work}" if work else name
 
 
-# stuff i like: (now.json key, row label, entry formatter, separator)
+# stuff i like: (now.json key, row label, entry formatter)
 LIKES = [
-    ("books", "books", book, "<br />"),
-    ("png_books", "books by png authors", book, "<br />"),
-    ("music", "music", track, " &middot; "),
-    ("youtube", "youtube channels", named, " &middot; "),
-    ("series", "netflix series", named, " &middot; "),
-    ("movies", "netflix movies", named, " &middot; "),
-    ("comedians", "comedians", comedian, " &middot; "),
-    ("websites", "websites", named, " &middot; "),
+    ("books", "books", book),
+    ("png_books", "books by png authors", book),
+    ("music", "music", track),
+    ("youtube", "youtube channels", named),
+    ("series", "tv series", named),
+    ("movies", "movies", named),
+    ("comedians", "comedians", comedian),
+    ("websites", "websites", named),
 ]
 
 
+def bullet_list(items):
+    """Render entries as a bulleted list inside a table cell."""
+    return "<ul>" + "".join(f"<li>{it}</li>" for it in items) + "</ul>"
+
+
 def build_likes(cfg):
-    rows = [row(key, label, sep.join(fmt(it) for it in cfg[key]))
-            for key, label, fmt, sep in LIKES if cfg.get(key)]
+    rows = [row(key, label, bullet_list(fmt(it) for it in cfg[key]))
+            for key, label, fmt in LIKES if cfg.get(key)]
     return "\n".join(["<table>", "\n".join(rows), "</table>"])
 
 
