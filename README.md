@@ -217,42 +217,42 @@ trading systems · data stories · AI tooling
 <!--row:books-->
 <tr>
 <td width="130"><code>books</code></td>
-<td>Seven Ways of Knowing (1991) &mdash; David Lazear<br />Eight Ways of Knowing (1999) &mdash; David Lazear<br />Grit (2016) &mdash; Angela Duckworth<br />The 4 Disciplines of Execution (2012) &mdash; Chris McChesney, Sean Covey and Jim Huling<br />Running Lean (2012) &mdash; Ash Maurya<br />Scaling Lean (2016) &mdash; Ash Maurya<br />The Zurich Axioms (1985) &mdash; Max Gunther<br />Trading with Ichimoku: A practical guide to low-risk Ichimoku strategies (2017) &mdash; Karen Péloille<br />Reminiscences of a Stock Operator (1923) &mdash; Edwin Lefèvre</td>
+<td><ul><li>Seven Ways of Knowing (1991) &mdash; David Lazear</li><li>Eight Ways of Knowing (1999) &mdash; David Lazear</li><li>Grit (2016) &mdash; Angela Duckworth</li><li>The 4 Disciplines of Execution (2012) &mdash; Chris McChesney, Sean Covey and Jim Huling</li><li>Running Lean (2012) &mdash; Ash Maurya</li><li>Scaling Lean (2016) &mdash; Ash Maurya</li><li>The Zurich Axioms (1985) &mdash; Max Gunther</li><li>Trading with Ichimoku: A practical guide to low-risk Ichimoku strategies (2017) &mdash; Karen Péloille</li><li>Reminiscences of a Stock Operator (1923) &mdash; Edwin Lefèvre</li></ul></td>
 </tr>
 <!--row:png_books-->
 <tr>
 <td width="130"><code>books by png authors</code></td>
-<td>Kiki: Ten Thousand Years in a Lifetime (1968) &mdash; Albert Maori Kiki<br />Maiba (1979) &mdash; Russell Soaba</td>
+<td><ul><li>Kiki: Ten Thousand Years in a Lifetime (1968) &mdash; Albert Maori Kiki</li><li>Maiba (1979) &mdash; Russell Soaba</li></ul></td>
 </tr>
 <!--row:music-->
 <tr>
 <td width="130"><code>music</code></td>
-<td>Guthrie Govan &middot; Polyphia &middot; Van Halen &middot; Greg Howe &middot; Joe Satriani &middot; Cloudkicker &middot; CASIOPEA</td>
+<td><ul><li>Guthrie Govan</li><li>Polyphia</li><li>Van Halen</li><li>Greg Howe</li><li>Joe Satriani</li><li>Cloudkicker</li><li>CASIOPEA</li></ul></td>
 </tr>
 <!--row:youtube-->
 <tr>
 <td width="130"><code>youtube channels</code></td>
-<td><a href="https://www.youtube.com/@OutdoorBoys">Outdoor Boys</a> &middot; <a href="https://www.youtube.com/@outdoortom9675">Outdoor Tom</a> &middot; <a href="https://www.youtube.com/@AshMaurya">Ash Maurya</a> &middot; <a href="https://www.youtube.com/@PredictiveHistory">Predictive History</a></td>
+<td><ul><li><a href="https://www.youtube.com/@OutdoorBoys">Outdoor Boys</a></li><li><a href="https://www.youtube.com/@outdoortom9675">Outdoor Tom</a></li><li><a href="https://www.youtube.com/@AshMaurya">Ash Maurya</a></li><li><a href="https://www.youtube.com/@PredictiveHistory">Predictive History</a></li></ul></td>
 </tr>
 <!--row:series-->
 <tr>
 <td width="130"><code>tv series</code></td>
-<td>Mindhunter &middot; Midnight Diner &middot; House of Cards &middot; The Crown &middot; Better Call Saul &middot; Breaking Bad &middot; Ozark &middot; Rick &amp; Morty &middot; Black Mirror &middot; Seinfeld &middot; Lupin &middot; The Diplomat &middot; 3 Body Problem &middot; Bet &middot; The Dark Crystal: Age of Resistance &middot; The Dinosaurs &middot; Dr. House</td>
+<td><ul><li>Mindhunter</li><li>Midnight Diner</li><li>House of Cards</li><li>The Crown</li><li>Better Call Saul</li><li>Breaking Bad</li><li>Ozark</li><li>Rick &amp; Morty</li><li>Black Mirror</li><li>Seinfeld</li><li>Lupin</li><li>The Diplomat</li><li>3 Body Problem</li><li>Bet</li><li>The Dark Crystal: Age of Resistance</li><li>The Dinosaurs</li><li>Dr. House</li></ul></td>
 </tr>
 <!--row:movies-->
 <tr>
 <td width="130"><code>movies</code></td>
-<td>Rush (2013) &middot; Inception (2010) &middot; Lord of the Rings Trilogy &middot; The Hobbit Trilogy &middot; Star Wars Trilogies &middot; Kung Fu Hustle (2004) &middot; Kill Bill 1 (2003) &middot; Kill Bill 2 (2004) &middot; Scarface (1983) &middot; Oppenheimer (2023)</td>
+<td><ul><li>Rush (2013)</li><li>Inception (2010)</li><li>Lord of the Rings Trilogy</li><li>The Hobbit Trilogy</li><li>Star Wars Trilogies</li><li>Kung Fu Hustle (2004)</li><li>Kill Bill 1 (2003)</li><li>Kill Bill 2 (2004)</li><li>Scarface (1983)</li><li>Oppenheimer (2023)</li></ul></td>
 </tr>
 <!--row:comedians-->
 <tr>
 <td width="130"><code>comedians</code></td>
-<td>Dave Chappelle &mdash; stand-up &middot; Rowan Atkinson &mdash; The Thin Blue Line, Blackadder</td>
+<td><ul><li>Dave Chappelle &mdash; stand-up</li><li>Rowan Atkinson &mdash; The Thin Blue Line, Blackadder</li></ul></td>
 </tr>
 <!--row:websites-->
 <tr>
 <td width="130"><code>websites</code></td>
-<td><a href="https://oceanofpdf.com">oceanofpdf.com</a> &middot; <a href="https://pudding.cool">pudding.cool</a></td>
+<td><ul><li><a href="https://oceanofpdf.com">oceanofpdf.com</a></li><li><a href="https://pudding.cool">pudding.cool</a></li></ul></td>
 </tr>
 </table>
 
