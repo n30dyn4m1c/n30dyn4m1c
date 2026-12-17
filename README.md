@@ -236,12 +236,12 @@ trading systems · data stories · AI tooling
 </tr>
 <!--row:series-->
 <tr>
-<td width="130"><code>netflix series</code></td>
+<td width="130"><code>tv series</code></td>
 <td>Mindhunter &middot; Midnight Diner &middot; House of Cards &middot; The Crown &middot; Better Call Saul &middot; Breaking Bad &middot; Ozark &middot; Rick &amp; Morty &middot; Black Mirror &middot; Seinfeld &middot; Lupin &middot; The Diplomat &middot; 3 Body Problem &middot; Bet &middot; The Dark Crystal: Age of Resistance &middot; The Dinosaurs &middot; Dr. House</td>
 </tr>
 <!--row:movies-->
 <tr>
-<td width="130"><code>netflix movies</code></td>
+<td width="130"><code>movies</code></td>
 <td>Rush (2013) &middot; Inception (2010) &middot; Lord of the Rings Trilogy &middot; The Hobbit Trilogy &middot; Star Wars Trilogies &middot; Kung Fu Hustle (2004) &middot; Kill Bill 1 (2003) &middot; Kill Bill 2 (2004) &middot; Scarface (1983) &middot; Oppenheimer (2023)</td>
 </tr>
 <!--row:comedians-->

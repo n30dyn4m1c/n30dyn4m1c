@@ -222,8 +222,8 @@ LIKES = [
     ("png_books", "books by png authors", book, "<br />"),
     ("music", "music", track, " &middot; "),
     ("youtube", "youtube channels", named, " &middot; "),
-    ("series", "netflix series", named, " &middot; "),
-    ("movies", "netflix movies", named, " &middot; "),
+    ("series", "tv series", named, " &middot; "),
+    ("movies", "movies", named, " &middot; "),
     ("comedians", "comedians", comedian, " &middot; "),
     ("websites", "websites", named, " &middot; "),
 ]
