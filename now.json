@@ -86,7 +86,9 @@
       { "name": "The Diplomat" },
       { "name": "3 Body Problem" },
       { "name": "Bet" },
-      { "name": "The Dark Crystal: Age of Resistance" }
+      { "name": "The Dark Crystal: Age of Resistance" },
+      { "name": "The Dinosaurs" },
+      { "name": "Dr. House" }
     ],
     "movies": [
       { "name": "Rush", "year": 2013 },
