@@ -74,7 +74,7 @@ trading systems · data stories · AI tooling
 <!--row:exploring-->
 <tr>
 <td width="130"><code>currently exploring</code></td>
-<td>Gemini Tasks <sub>since 12 Dec</sub><br />Google Colab <sub>since 12 Dec</sub><br />Gemini 4 Neon <sub>since 10 Dec</sub><br />Antigravity <sub>since 10 Dec</sub><br />Gemini Swarms <sub>since 10 Dec</sub></td>
+<td>Gemini Neon on Antigravity CLI (agy) <sub>since 21 Dec</sub><br />Gemini Tasks <sub>since 12 Dec</sub><br />Google Colab <sub>since 12 Dec</sub><br />Gemini 4 Neon <sub>since 10 Dec</sub><br />Antigravity <sub>since 10 Dec</sub><br />Gemini Swarms <sub>since 10 Dec</sub></td>
 </tr>
 <!--row:explored-->
 <tr>
@@ -93,7 +93,7 @@ trading systems · data stories · AI tooling
 </tr>
 </table>
 
-<sub>last sync &middot; 21 Dec 2026 &middot; 18:35 GMT+10</sub>
+<sub>last sync &middot; 21 Dec 2026 &middot; 20:30 GMT+10</sub>
 
 <!-- NOW:END -->
 
