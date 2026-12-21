@@ -1,5 +1,6 @@
 {
   "exploring": [
+    { "name": "Gemini Neon on Antigravity CLI (agy)", "since": "2026-12-21" },
     { "name": "Gemini Tasks", "since": "2026-12-12" },
     { "name": "Google Colab", "since": "2026-12-12" },
     { "name": "Gemini 4 Neon", "since": "2026-12-10" },
