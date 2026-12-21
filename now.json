@@ -1,13 +1,16 @@
 {
   "exploring": [
     { "name": "Gemini Neon on Antigravity CLI (agy)", "since": "2026-12-21" },
-    { "name": "Gemini Tasks", "since": "2026-12-12" },
-    { "name": "Google Colab", "since": "2026-12-12" },
-    { "name": "Gemini 4 Neon", "since": "2026-12-10" },
-    { "name": "Antigravity", "since": "2026-12-10" },
-    { "name": "Gemini Swarms", "since": "2026-12-10" }
+    { "name": "Claude Opus 5.6", "since": "2026-12-21" },
+    { "name": "Claude Sonnet 5.6", "since": "2026-12-21" },
+    { "name": "Antigravity Mobile App", "since": "2026-12-21" }
   ],
   "explored": [
+    { "name": "Gemini Tasks", "since": "2026-12-12", "until": "2026-12-21" },
+    { "name": "Google Colab", "since": "2026-12-12", "until": "2026-12-21" },
+    { "name": "Gemini 4 Neon", "since": "2026-12-10", "until": "2026-12-21" },
+    { "name": "Antigravity", "since": "2026-12-10", "until": "2026-12-21" },
+    { "name": "Gemini Swarms", "since": "2026-12-10", "until": "2026-12-21" },
     { "name": "Canon DSLR raw photo editing with DarkTable MCP and DeepSeek v4.1 Flash Free on OpenCode", "since": "2026-11-19", "until": "2026-12-10" },
     { "name": "Darktable MCP with OpenCode DeepSeek v4.1 Flash Free", "since": "2026-11-19", "until": "2026-12-10" },
     { "name": "Fable 5.2 in Plan Mode", "since": "2026-11-19", "until": "2026-12-10" },
