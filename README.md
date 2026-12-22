@@ -74,7 +74,7 @@ trading systems · data stories · AI tooling
 <!--row:exploring-->
 <tr>
 <td width="130"><code>currently exploring</code></td>
-<td>Gemini Neon on Antigravity CLI (agy) <sub>since 21 Dec</sub><br />Claude Opus 5.6 <sub>since 21 Dec</sub><br />Claude Sonnet 5.6 <sub>since 21 Dec</sub><br />Antigravity Mobile App <sub>since 21 Dec</sub></td>
+<td>Claude Opus 5.6 <sub>since 22 Dec</sub><br />Claude Sonnet 5.6 <sub>since 22 Dec</sub><br />Antigravity Mobile App <sub>since 22 Dec</sub><br />Gemini Neon on Antigravity CLI (agy) <sub>since 21 Dec</sub></td>
 </tr>
 <!--row:explored-->
 <tr>
@@ -93,7 +93,7 @@ trading systems · data stories · AI tooling
 </tr>
 </table>
 
-<sub>last sync &middot; 22 Dec 2026 &middot; 09:12 GMT+10</sub>
+<sub>last sync &middot; 22 Dec 2026 &middot; 09:27 GMT+10</sub>
 
 <!-- NOW:END -->
 
