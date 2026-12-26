@@ -227,7 +227,7 @@ trading systems · data stories · AI tooling
 <!--row:music-->
 <tr>
 <td width="130"><code>music</code></td>
-<td><ul><li>Guthrie Govan</li><li>Polyphia</li><li>Van Halen</li><li>Greg Howe</li><li>Joe Satriani</li><li>Cloudkicker</li><li>CASIOPEA</li></ul></td>
+<td><ul><li>Guthrie Govan</li><li>Polyphia</li><li>Van Halen</li><li>Greg Howe</li><li>Joe Satriani</li><li>Cloudkicker</li><li>CASIOPEA</li><li>Guns N&#x27; Roses</li><li>Queen</li><li>Eagles</li><li>Toto</li><li>Steve Vai</li><li>Mr. Big</li></ul></td>
 </tr>
 <!--row:youtube-->
 <tr>
