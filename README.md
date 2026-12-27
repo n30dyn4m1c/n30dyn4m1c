@@ -12,8 +12,159 @@
 ```
 $ whoami
 neo malesa · port moresby, png
-trading systems · data stories · AI tooling
+enterprise data systems · AI engineering
+data stories · trading systems
 ```
+
+**I design and build data systems for institutions in Papua New Guinea and the Pacific.**<br />
+Founder and Principal Engineer, [Abide Tech](https://abidetechpacific.com) &middot; Team Leader, Online Services, University of Papua New Guinea
+
+![enterprise data systems](https://img.shields.io/badge/enterprise%20data%20systems-00FFCC?style=flat-square)
+![higher education](https://img.shields.io/badge/higher%20education-FF00CC?style=flat-square)
+![AI engineering](https://img.shields.io/badge/AI%20engineering-00FFCC?style=flat-square)
+![Port Moresby · PNG](https://img.shields.io/badge/Port%20Moresby%20%C2%B7%20PNG-0D0221?style=flat-square&logo=googlemaps&logoColor=00FFCC)
+
+[![Abide Tech](https://img.shields.io/badge/Abide%20Tech-0D0221?style=for-the-badge)](https://abidetechpacific.com)
+[![neomalesa.com](https://img.shields.io/badge/neomalesa.com-0D0221?style=for-the-badge&logo=googlechrome&logoColor=00FFCC)](https://neomalesa.com)
+[![X](https://img.shields.io/badge/@n30dyn4m1c-0D0221?style=for-the-badge&logo=x&logoColor=00FFCC)](https://x.com/n30dyn4m1c)
+[![Medium](https://img.shields.io/badge/@neomalesa-0D0221?style=for-the-badge&logo=medium&logoColor=FF00CC)](https://medium.com/@neomalesa)
+[![followers](https://img.shields.io/github/followers/n30dyn4m1c?style=for-the-badge&logo=github&logoColor=00FFCC&label=followers&labelColor=0D0221&color=0D0221)](https://github.com/n30dyn4m1c)
+[![visitors](https://api.visitorbadge.io/api/visitors?path=n30dyn4m1c&label=VISITORS&labelColor=%230D0221&countColor=%2300FFCC&style=for-the-badge)](https://github.com/n30dyn4m1c/n30dyn4m1c)
+
+<sub><a href="#01--institutional-systems"><code>01 institutional systems</code></a> &middot; <a href="#02--free-and-open-source"><code>02 free + open source</code></a> &middot; <a href="#03--data-stories"><code>03 data stories</code></a> &middot; <a href="#04--trading-and-experiments"><code>04 trading + experiments</code></a> &middot; <a href="#05--live"><code>05 live</code></a> &middot; <a href="#06--writing"><code>06 writing</code></a> &middot; <a href="#07--stack"><code>07 stack</code></a> &middot; <a href="#08--stats"><code>08 stats</code></a> &middot; <a href="#09--stuff-i-like"><code>09 likes</code></a> &middot; <a href="#10--status"><code>10 status</code></a></sub>
+
+</div>
+
+---
+
+### `01 · institutional systems`
+
+These systems are built for student, staff and financial records, so their code and data stay private.
+
+<table>
+<tr>
+<td width="130"><code>n30 erp</code></td>
+<td><b>N30 ERP</b> &mdash; a home-grown ERP for universities and colleges, designed and built in Papua New Guinea. <sub>in development &middot; private</sub></td>
+</tr>
+<tr>
+<td width="130"><code>university of png</code></td>
+<td><b>Online Services</b> &mdash; more than a decade of in-house web and enterprise software, including student database administration. <sub>in service &middot; private</sub><br /><b>UPNG website</b> &mdash; the university's new site on Django and Wagtail. <sub>in development &middot; private</sub></td>
+</tr>
+<tr>
+<td width="130"><code>client work</code></td>
+<td><b>Klower's Axiological Institute</b> &mdash; learning and student information systems for a new higher education institution. <sub>in development &middot; private</sub></td>
+</tr>
+<tr>
+<td width="130"><code>abide tech</code></td>
+<td>Systems analysis &middot; data management &middot; systems integration &middot; process automation &middot; mobile-first access &middot; business intelligence &middot; data governance and security &middot; cloud and backup &middot; training and adoption</td>
+</tr>
+</table>
+
+**How I work.** Your institution owns its data and decides where it is held. Access controls, audit trails and backups are designed in from the start. Good records come first, so any AI you adopt works from facts.
+
+**Credentials.** MSc in ICT Convergence, Handong Global University, South Korea &middot; BSc in Mathematics, Statistics and Computer Science, University of Papua New Guinea &middot; Grand Pacific Prize, Pacific Dataviz Challenge 2026
+
+<sub>have a records problem? &middot; <a href="https://abidetechpacific.com"><code>request an initial assessment ↗</code></a></sub>
+
+---
+
+### `02 · free and open source`
+
+<!-- curated by hand: a few per theme. GitHub's pinned repos render below this README. -->
+
+<table>
+<tr>
+<td width="130"><code>students</code></td>
+<td><a href="https://github.com/n30dyn4m1c/upng-gpa-calculator_"><b>upng-gpa-calculator_</b></a> &mdash; GPA calculator for UPNG students &middot; <a href="https://n30dyn4m1c.github.io/upng-gpa-calculator_/"><code>live ↗</code></a></td>
+</tr>
+<tr>
+<td width="130"><code>ai tooling</code></td>
+<td><a href="https://github.com/n30dyn4m1c/opencode-deepseek-effort-escalation"><b>opencode-deepseek-effort-escalation</b></a> &mdash; auto-escalates DeepSeek reasoning effort in opencode when the model is struggling<br /><a href="https://github.com/n30dyn4m1c/dsh-client-ui-deepseek-peak"><b>dsh-client-ui-deepseek-peak</b></a> &mdash; DeepSeek Harness plugin showing live peak / off-peak pricing in your timezone &middot; <a href="https://www.npmjs.com/package/dsh-client-ui-deepseek-peak"><code>npm ↗</code></a><br /><a href="https://neomalesa.com/resources/"><b>thinking tools</b></a> &mdash; 23 free reasoning workflows for AI chat</td>
+</tr>
+<tr>
+<td width="130"><code>apps</code></td>
+<td><a href="https://github.com/n30dyn4m1c/360-photo-app"><b>360-photo-app</b></a> &mdash; Android capture and stitching of 360° photo spheres with CameraX and OpenCV <img alt="360-photo-app stars" src="https://img.shields.io/github/stars/n30dyn4m1c/360-photo-app?style=flat-square&label=%E2%98%85&labelColor=0D0221&color=00FFCC" /><br /><a href="https://github.com/n30dyn4m1c/pdf-tts"><b>pdf-tts</b></a> &mdash; Android app that reads local PDFs aloud, offline<br /><a href="https://github.com/n30dyn4m1c/n30-walks"><b>n30-walks</b></a> &mdash; Stride, a walk recorder with 3D replays and GPX export</td>
+</tr>
+<tr>
+<td width="130"><code>devops</code></td>
+<td><a href="https://github.com/n30dyn4m1c/mt5-deploy-agent"><b>mt5-deploy-agent</b></a> &mdash; Go daemon that pulls EA source from GitHub, compiles it in Wine MetaTrader 5 and reports via webhook</td>
+</tr>
+</table>
+
+<sub>more &middot; <a href="https://github.com/n30dyn4m1c?tab=repositories">all repositories</a></sub>
+
+---
+
+### `03 · data stories`
+
+<table>
+<tr>
+<td width="130"><code>prize winner</code></td>
+<td><a href="https://github.com/n30dyn4m1c/pacificdatavizchallenge26"><b>pacificdatavizchallenge26</b></a> &mdash; <b>The Ocean Knows First</b>: scrollytelling PNG's El Niño droughts. Grand Pacific Prize, Pacific Dataviz Challenge 2026 &middot; <a href="https://n30dyn4m1c.github.io/pacificdatavizchallenge26"><code>live ↗</code></a></td>
+</tr>
+<tr>
+<td width="130"><code>public record</code></td>
+<td><a href="https://github.com/n30dyn4m1c/png-calls-to-resign"><b>png-calls-to-resign</b></a> &mdash; 27 public calls to resign since 2019, one resignation &middot; <a href="https://n30dyn4m1c.github.io/png-calls-to-resign/"><code>live ↗</code></a></td>
+</tr>
+<tr>
+<td width="130"><code>more</code></td>
+<td><a href="https://neomalesa.com/dataviz/">all visualisations on neomalesa.com</a></td>
+</tr>
+</table>
+
+---
+
+### `04 · trading and experiments`
+
+<table>
+<tr>
+<td width="130"><code>markets</code></td>
+<td><a href="https://github.com/n30dyn4m1c/gold-pro-scalper"><b>gold-pro-scalper</b></a> &mdash; XAUUSD M1 mean-reversion scalpers for MT5: Z-score entries, cost-aware TickRobust variant <img alt="gold-pro-scalper stars" src="https://img.shields.io/github/stars/n30dyn4m1c/gold-pro-scalper?style=flat-square&label=%E2%98%85&labelColor=0D0221&color=00FFCC" /><br /><a href="https://github.com/n30dyn4m1c/crt-turtlesoup-ea"><b>crt-turtlesoup-ea</b></a> &mdash; Candle Range Theory Turtle Soup alerts across M15 &ndash; Monthly <img alt="crt-turtlesoup-ea stars" src="https://img.shields.io/github/stars/n30dyn4m1c/crt-turtlesoup-ea?style=flat-square&label=%E2%98%85&labelColor=0D0221&color=00FFCC" /><br /><a href="https://github.com/n30dyn4m1c/ichimoku-h4-m1-align"><b>ichimoku-h4-m1-align</b></a> &mdash; multi-timeframe Ichimoku alignment with ATR risk protection and equity-scaled sizing</td>
+</tr>
+<tr>
+<td width="130"><code>games</code></td>
+<td><a href="https://github.com/n30dyn4m1c/kumul-cruiser"><b>kumul-cruiser</b></a> &mdash; offline 4WD driving on real Papua New Guinea roads, for Android and the browser &middot; <a href="https://neomalesa.itch.io/kumul-cruiser"><code>play ↗</code></a><br /><a href="https://github.com/n30dyn4m1c/rugbygoalkick"><b>rugbygoalkick</b></a> &mdash; 3D rugby league goal-kicking in Three.js, with wind physics and offline PWA play &middot; <a href="https://n30dyn4m1c.github.io/rugbygoalkick"><code>play ↗</code></a></td>
+</tr>
+</table>
+
+<sub>experiments, not financial advice</sub>
+
+---
+
+### `05 · live`
+
+<!-- NOW:START -->
+
+<table>
+<!--row:exploring-->
+<tr>
+<td width="130"><code>currently exploring</code></td>
+<td>Claude Opus 5.6 <sub>since 22 Dec</sub><br />Claude Sonnet 5.6 <sub>since 22 Dec</sub><br />Antigravity Mobile App <sub>since 22 Dec</sub><br />Gemini Neon on Antigravity CLI (agy) <sub>since 21 Dec</sub></td>
+</tr>
+<!--row:explored-->
+<tr>
+<td width="130"><code>previously explored</code></td>
+<td><details><summary>37 entries &middot; 22 Aug &ndash; 21 Dec</summary>Gemini Tasks <sub>12 Dec &ndash; 21 Dec</sub> &middot; Google Colab <sub>12 Dec &ndash; 21 Dec</sub> &middot; Gemini 4 Neon <sub>10 Dec &ndash; 21 Dec</sub> &middot; Antigravity <sub>10 Dec &ndash; 21 Dec</sub> &middot; Gemini Swarms <sub>10 Dec &ndash; 21 Dec</sub> &middot; Canon DSLR raw photo editing with DarkTable MCP and DeepSeek v4.1 Flash Free on OpenCode <sub>19 Nov &ndash; 10 Dec</sub> &middot; Darktable MCP with OpenCode DeepSeek v4.1 Flash Free <sub>19 Nov &ndash; 10 Dec</sub> &middot; Fable 5.2 in Plan Mode <sub>19 Nov &ndash; 10 Dec</sub> &middot; Preparing Fable 5.2 prompts using Grok skills <sub>19 Nov &ndash; 10 Dec</sub> &middot; Multiple Gemini Skills used in chat <sub>19 Nov &ndash; 10 Dec</sub> &middot; Copying Gemini Skills to Grok Skills and Optimizing for Accuracy <sub>14 Nov &ndash; 10 Dec</sub> &middot; Migrating Gemini Gems to Skills <sub>13 Nov &ndash; 10 Dec</sub> &middot; Fable 5.2 <sub>10 Nov &ndash; 10 Dec</sub> &middot; Liquid AI LFM3 <sub>29 Oct &ndash; 10 Nov</sub> &middot; Qwen uncensored local models: JOSIEFIED-Qwen3-8B, Huihui-Qwen3.5-9B <sub>21 Oct &ndash; 10 Nov</sub> &middot; OpenCode free models: DeepSeek v4.1-Flash-Free and GLM 5.3-Flash-Free <sub>21 Oct &ndash; 10 Nov</sub> &middot; DeepSeek V4.1 Flash 1017 <sub>18 Oct &ndash; 10 Nov</sub> &middot; Claude in Google Docs <sub>18 Oct &ndash; 10 Nov</sub> &middot; Opus 5.5 optimizing PC <sub>18 Oct &ndash; 10 Nov</sub> &middot; Sonnet 5.5 <sub>12 Oct &ndash; 18 Oct</sub> &middot; Claude Projects <sub>12 Oct &ndash; 18 Oct</sub> &middot; Speech Feedback Loops <sub>12 Oct &ndash; 18 Oct</sub> &middot; Grok Voice Mode <sub>12 Oct &ndash; 18 Oct</sub> &middot; Claude Opus 5.5 <sub>23 Sep &ndash; 12 Oct</sub> &middot; MT5 Unraided Liquidity Indicator <sub>23 Sep &ndash; 12 Oct</sub> &middot; Pen and Paper Journaling <sub>23 Sep &ndash; 12 Oct</sub> &middot; OpenRouter <sub>28 Aug &ndash; 23 Sep</sub> &middot; GLM 5.3 Flash <sub>28 Aug &ndash; 23 Sep</sub> &middot; TikTok Studio Live <sub>28 Aug &ndash; 23 Sep</sub> &middot; Scrollytelling <sub>28 Aug &ndash; 23 Sep</sub> &middot; Claude Code Routines <sub>28 Aug &ndash; 23 Sep</sub> &middot; Market Profile MT5 Indicator <sub>28 Aug &ndash; 23 Sep</sub> &middot; Kimi K3 <sub>24 Aug &ndash; 28 Aug</sub> &middot; Ox Alpha <sub>24 Aug &ndash; 28 Aug</sub> &middot; DeepSeek Harness <sub>24 Aug &ndash; 28 Aug</sub> &middot; DeepSeek V4-Flash <sub>22 Aug &ndash; 28 Aug</sub> &middot; OpenCode <sub>22 Aug &ndash; 28 Aug</sub></details></td>
+</tr>
+<!--row:weather-->
+<tr>
+<td width="130"><code>port moresby</code></td>
+<td>31&deg;C &middot; drizzle &middot; 65% RH &middot; wind 24 km/h</td>
+</tr>
+<!--row:markets-->
+<tr>
+<td width="130"><code>markets</code></td>
+<td><img alt="XAUUSD $3,636.80 ▼ 0.05%" src="https://img.shields.io/badge/XAUUSD-%243%2C636.80%20%E2%96%BC%200.05%25-FF00CC?style=flat-square&amp;labelColor=0D0221" />&nbsp;<img alt="BTCUSD $49,200 ▼ 1.20%" src="https://img.shields.io/badge/BTCUSD-%2449%2C200%20%E2%96%BC%201.20%25-FF00CC?style=flat-square&amp;labelColor=0D0221" /></td>
+</tr>
+</table>
+
+<sub>last sync &middot; 27 Dec 2026 &middot; 12:45 GMT+10</sub>
+
+<!-- NOW:END -->
+
+<img alt="market tape: one-week XAUUSD and BTCUSD price lines" src="https://raw.githubusercontent.com/n30dyn4m1c/n30dyn4m1c/main/assets/tape.svg" />
+
+<details><summary><code>$ cat png.map</code></summary>
 
 ```
 ........................................:......................:::::::::::
@@ -49,90 +200,11 @@ trading systems · data stories · AI tooling
 ..........................................................................
 ```
 
-![systems](https://img.shields.io/badge/systems-00FFCC?style=flat-square)
-![algorithmic trading](https://img.shields.io/badge/algorithmic%20trading-FF00CC?style=flat-square)
-![AI](https://img.shields.io/badge/AI-00FFCC?style=flat-square)
-![Port Moresby · PNG](https://img.shields.io/badge/Port%20Moresby%20%C2%B7%20PNG-0D0221?style=flat-square&logo=googlemaps&logoColor=00FFCC)
-
-[![neomalesa.com](https://img.shields.io/badge/neomalesa.com-0D0221?style=for-the-badge&logo=googlechrome&logoColor=00FFCC)](https://neomalesa.com)
-[![X](https://img.shields.io/badge/@n30dyn4m1c-0D0221?style=for-the-badge&logo=x&logoColor=00FFCC)](https://x.com/n30dyn4m1c)
-[![Medium](https://img.shields.io/badge/@neomalesa-0D0221?style=for-the-badge&logo=medium&logoColor=FF00CC)](https://medium.com/@neomalesa)
-[![followers](https://img.shields.io/github/followers/n30dyn4m1c?style=for-the-badge&logo=github&logoColor=00FFCC&label=followers&labelColor=0D0221&color=0D0221)](https://github.com/n30dyn4m1c)
-[![visitors](https://api.visitorbadge.io/api/visitors?path=n30dyn4m1c&label=VISITORS&labelColor=%230D0221&countColor=%2300FFCC&style=for-the-badge)](https://github.com/n30dyn4m1c/n30dyn4m1c)
-
-<sub><a href="#01--live"><code>01 live</code></a> &middot; <a href="#02--projects"><code>02 projects</code></a> &middot; <a href="#03--writing"><code>03 writing</code></a> &middot; <a href="#04--stack"><code>04 stack</code></a> &middot; <a href="#05--stats"><code>05 stats</code></a> &middot; <a href="#06--stuff-i-like"><code>06 likes</code></a> &middot; <a href="#07--status"><code>07 status</code></a></sub>
-
-</div>
+</details>
 
 ---
 
-### `01 · live`
-
-<!-- NOW:START -->
-
-<table>
-<!--row:exploring-->
-<tr>
-<td width="130"><code>currently exploring</code></td>
-<td>Claude Opus 5.6 <sub>since 22 Dec</sub><br />Claude Sonnet 5.6 <sub>since 22 Dec</sub><br />Antigravity Mobile App <sub>since 22 Dec</sub><br />Gemini Neon on Antigravity CLI (agy) <sub>since 21 Dec</sub></td>
-</tr>
-<!--row:explored-->
-<tr>
-<td width="130"><code>previously explored</code></td>
-<td><details><summary>37 entries &middot; 22 Aug &ndash; 21 Dec</summary>Gemini Tasks <sub>12 Dec &ndash; 21 Dec</sub> &middot; Google Colab <sub>12 Dec &ndash; 21 Dec</sub> &middot; Gemini 4 Neon <sub>10 Dec &ndash; 21 Dec</sub> &middot; Antigravity <sub>10 Dec &ndash; 21 Dec</sub> &middot; Gemini Swarms <sub>10 Dec &ndash; 21 Dec</sub> &middot; Canon DSLR raw photo editing with DarkTable MCP and DeepSeek v4.1 Flash Free on OpenCode <sub>19 Nov &ndash; 10 Dec</sub> &middot; Darktable MCP with OpenCode DeepSeek v4.1 Flash Free <sub>19 Nov &ndash; 10 Dec</sub> &middot; Fable 5.2 in Plan Mode <sub>19 Nov &ndash; 10 Dec</sub> &middot; Preparing Fable 5.2 prompts using Grok skills <sub>19 Nov &ndash; 10 Dec</sub> &middot; Multiple Gemini Skills used in chat <sub>19 Nov &ndash; 10 Dec</sub> &middot; Copying Gemini Skills to Grok Skills and Optimizing for Accuracy <sub>14 Nov &ndash; 10 Dec</sub> &middot; Migrating Gemini Gems to Skills <sub>13 Nov &ndash; 10 Dec</sub> &middot; Fable 5.2 <sub>10 Nov &ndash; 10 Dec</sub> &middot; Liquid AI LFM3 <sub>29 Oct &ndash; 10 Nov</sub> &middot; Qwen uncensored local models: JOSIEFIED-Qwen3-8B, Huihui-Qwen3.5-9B <sub>21 Oct &ndash; 10 Nov</sub> &middot; OpenCode free models: DeepSeek v4.1-Flash-Free and GLM 5.3-Flash-Free <sub>21 Oct &ndash; 10 Nov</sub> &middot; DeepSeek V4.1 Flash 1017 <sub>18 Oct &ndash; 10 Nov</sub> &middot; Claude in Google Docs <sub>18 Oct &ndash; 10 Nov</sub> &middot; Opus 5.5 optimizing PC <sub>18 Oct &ndash; 10 Nov</sub> &middot; Sonnet 5.5 <sub>12 Oct &ndash; 18 Oct</sub> &middot; Claude Projects <sub>12 Oct &ndash; 18 Oct</sub> &middot; Speech Feedback Loops <sub>12 Oct &ndash; 18 Oct</sub> &middot; Grok Voice Mode <sub>12 Oct &ndash; 18 Oct</sub> &middot; Claude Opus 5.5 <sub>23 Sep &ndash; 12 Oct</sub> &middot; MT5 Unraided Liquidity Indicator <sub>23 Sep &ndash; 12 Oct</sub> &middot; Pen and Paper Journaling <sub>23 Sep &ndash; 12 Oct</sub> &middot; OpenRouter <sub>28 Aug &ndash; 23 Sep</sub> &middot; GLM 5.3 Flash <sub>28 Aug &ndash; 23 Sep</sub> &middot; TikTok Studio Live <sub>28 Aug &ndash; 23 Sep</sub> &middot; Scrollytelling <sub>28 Aug &ndash; 23 Sep</sub> &middot; Claude Code Routines <sub>28 Aug &ndash; 23 Sep</sub> &middot; Market Profile MT5 Indicator <sub>28 Aug &ndash; 23 Sep</sub> &middot; Kimi K3 <sub>24 Aug &ndash; 28 Aug</sub> &middot; Ox Alpha <sub>24 Aug &ndash; 28 Aug</sub> &middot; DeepSeek Harness <sub>24 Aug &ndash; 28 Aug</sub> &middot; DeepSeek V4-Flash <sub>22 Aug &ndash; 28 Aug</sub> &middot; OpenCode <sub>22 Aug &ndash; 28 Aug</sub></details></td>
-</tr>
-<!--row:weather-->
-<tr>
-<td width="130"><code>port moresby</code></td>
-<td>31&deg;C &middot; drizzle &middot; 65% RH &middot; wind 24 km/h</td>
-</tr>
-<!--row:markets-->
-<tr>
-<td width="130"><code>markets</code></td>
-<td><img alt="XAUUSD $3,636.80 ▼ 0.05%" src="https://img.shields.io/badge/XAUUSD-%243%2C636.80%20%E2%96%BC%200.05%25-FF00CC?style=flat-square&amp;labelColor=0D0221" />&nbsp;<img alt="BTCUSD $49,200 ▼ 1.20%" src="https://img.shields.io/badge/BTCUSD-%2449%2C200%20%E2%96%BC%201.20%25-FF00CC?style=flat-square&amp;labelColor=0D0221" /></td>
-</tr>
-</table>
-
-<sub>last sync &middot; 27 Dec 2026 &middot; 12:45 GMT+10</sub>
-
-<!-- NOW:END -->
-
-<img alt="market tape: one-week XAUUSD and BTCUSD price lines" src="https://raw.githubusercontent.com/n30dyn4m1c/n30dyn4m1c/main/assets/tape.svg" />
-
----
-
-### `02 · projects`
-
-<!-- curated by hand: a few per theme, newest-relevant first. GitHub's pinned repos render below this README. -->
-
-<table>
-<tr>
-<td width="130"><code>markets</code></td>
-<td><a href="https://github.com/n30dyn4m1c/gold-pro-scalper"><b>gold-pro-scalper</b></a> &mdash; XAUUSD M1 mean-reversion scalpers for MT5: Z-score entries, cost-aware TickRobust variant <img alt="gold-pro-scalper stars" src="https://img.shields.io/github/stars/n30dyn4m1c/gold-pro-scalper?style=flat-square&label=%E2%98%85&labelColor=0D0221&color=00FFCC" /><br /><a href="https://github.com/n30dyn4m1c/crt-turtlesoup-ea"><b>crt-turtlesoup-ea</b></a> &mdash; Candle Range Theory Turtle Soup alerts across M15 &ndash; Monthly <img alt="crt-turtlesoup-ea stars" src="https://img.shields.io/github/stars/n30dyn4m1c/crt-turtlesoup-ea?style=flat-square&label=%E2%98%85&labelColor=0D0221&color=00FFCC" /><br /><a href="https://github.com/n30dyn4m1c/ichimoku-h4-m1-align"><b>ichimoku-h4-m1-align</b></a> &mdash; multi-timeframe Ichimoku alignment with ATR risk protection and equity-scaled sizing</td>
-</tr>
-<tr>
-<td width="130"><code>systems</code></td>
-<td><a href="https://github.com/n30dyn4m1c/mt5-deploy-agent"><b>mt5-deploy-agent</b></a> &mdash; Go daemon that pulls EA source from GitHub, compiles it in Wine MetaTrader 5 and reports via webhook<br /><a href="https://github.com/n30dyn4m1c/pacific-family-tree"><b>pacific-family-tree</b></a> &mdash; Django registry for PNG customary descent, with disputed claims kept with provenance &middot; <a href="https://pacific-family-tree.onrender.com/"><code>live ↗</code></a></td>
-</tr>
-<tr>
-<td width="130"><code>ai tooling</code></td>
-<td><a href="https://github.com/n30dyn4m1c/opencode-deepseek-effort-escalation"><b>opencode-deepseek-effort-escalation</b></a> &mdash; auto-escalates DeepSeek reasoning effort in opencode when the model is struggling<br /><a href="https://github.com/n30dyn4m1c/dsh-client-ui-deepseek-peak"><b>dsh-client-ui-deepseek-peak</b></a> &mdash; DeepSeek Harness plugin showing live peak / off-peak pricing in your timezone &middot; <a href="https://www.npmjs.com/package/dsh-client-ui-deepseek-peak"><code>npm ↗</code></a></td>
-</tr>
-<tr>
-<td width="130"><code>data stories</code></td>
-<td><a href="https://github.com/n30dyn4m1c/pacificdatavizchallenge26"><b>pacificdatavizchallenge26</b></a> &mdash; scrollytelling PNG's El Niño droughts, from Niño 3.4 to the 2026 event &middot; <a href="https://n30dyn4m1c.github.io/pacificdatavizchallenge26"><code>live ↗</code></a><br /><a href="https://github.com/n30dyn4m1c/png-calls-to-resign"><b>png-calls-to-resign</b></a> &mdash; 27 public calls to resign since 2019, one resignation &middot; <a href="https://n30dyn4m1c.github.io/png-calls-to-resign/"><code>live ↗</code></a></td>
-</tr>
-<tr>
-<td width="130"><code>apps &amp; games</code></td>
-<td><a href="https://github.com/n30dyn4m1c/360-photo-app"><b>360-photo-app</b></a> &mdash; Android capture and stitching of 360° photo spheres with CameraX and OpenCV <img alt="360-photo-app stars" src="https://img.shields.io/github/stars/n30dyn4m1c/360-photo-app?style=flat-square&label=%E2%98%85&labelColor=0D0221&color=00FFCC" /><br /><a href="https://github.com/n30dyn4m1c/rugbygoalkick"><b>rugbygoalkick</b></a> &mdash; 3D rugby league goal-kicking in Three.js, with wind physics and offline PWA play &middot; <a href="https://n30dyn4m1c.github.io/rugbygoalkick"><code>play ↗</code></a></td>
-</tr>
-</table>
-
-<sub>more &middot; <a href="https://github.com/n30dyn4m1c?tab=repositories">all repositories</a></sub>
-
----
-
-### `03 · writing`
+### `06 · writing`
 
 <!-- MEDIUM:START -->
 
@@ -165,7 +237,7 @@ trading systems · data stories · AI tooling
 
 ---
 
-### `04 · stack`
+### `07 · stack`
 
 <table>
 <tr>
@@ -174,7 +246,11 @@ trading systems · data stories · AI tooling
 </tr>
 <tr>
 <td><code>web</code></td>
-<td><img alt="Svelte, Django, PHP, HTML, CSS" src="https://skillicons.dev/icons?i=svelte,django,php,html,css&theme=dark&perline=5" /></td>
+<td><img alt="Django, Svelte, PHP, HTML, CSS" src="https://skillicons.dev/icons?i=django,svelte,php,html,css&theme=dark&perline=5" /></td>
+</tr>
+<tr>
+<td><code>data</code></td>
+<td><img alt="PostgreSQL" src="https://skillicons.dev/icons?i=postgres&theme=dark&perline=5" /></td>
 </tr>
 <tr>
 <td><code>ops</code></td>
@@ -195,7 +271,7 @@ trading systems · data stories · AI tooling
 
 ---
 
-### `05 · stats`
+### `08 · stats`
 
 <div align="center">
 
@@ -209,7 +285,7 @@ trading systems · data stories · AI tooling
 
 ---
 
-### `06 · stuff i like`
+### `09 · stuff i like`
 
 <!-- LIKES:START -->
 
@@ -252,7 +328,7 @@ trading systems · data stories · AI tooling
 <!--row:websites-->
 <tr>
 <td width="130"><code>websites</code></td>
-<td><ul><li><a href="https://oceanofpdf.com">oceanofpdf.com</a></li><li><a href="https://pudding.cool">pudding.cool</a></li></ul></td>
+<td><ul><li><a href="https://pudding.cool">pudding.cool</a></li></ul></td>
 </tr>
 </table>
 
@@ -260,7 +336,7 @@ trading systems · data stories · AI tooling
 
 ---
 
-### `07 · status`
+### `10 · status`
 
 [![now](https://img.shields.io/github/actions/workflow/status/n30dyn4m1c/n30dyn4m1c/now.yml?style=for-the-badge&label=now&labelColor=0D0221&logo=githubactions&logoColor=00FFCC)](https://github.com/n30dyn4m1c/n30dyn4m1c/actions/workflows/now.yml)
 [![medium](https://img.shields.io/github/actions/workflow/status/n30dyn4m1c/n30dyn4m1c/medium.yml?style=for-the-badge&label=medium&labelColor=0D0221&logo=githubactions&logoColor=00FFCC)](https://github.com/n30dyn4m1c/n30dyn4m1c/actions/workflows/medium.yml)
