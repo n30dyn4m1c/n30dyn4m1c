@@ -73,7 +73,8 @@
       { "artist": "Eagles" },
       { "artist": "Toto" },
       { "artist": "Steve Vai" },
-      { "artist": "Mr. Big" }
+      { "artist": "Mr. Big" },
+      { "artist": "ABBA" }
     ],
     "youtube": [
       { "name": "Outdoor Boys", "url": "https://www.youtube.com/@OutdoorBoys" },
