@@ -12,7 +12,8 @@
 ```
 $ whoami
 neo malesa · port moresby, png
-enterprise data systems · AI engineering · data stories · trading systems
+enterprise data systems · AI engineering
+data stories · trading systems
 ```
 
 **I design and build data systems for institutions in Papua New Guinea and the Pacific.**<br />
