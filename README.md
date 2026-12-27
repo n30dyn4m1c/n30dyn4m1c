@@ -327,7 +327,7 @@ These systems are built for student, staff and financial records, so their code 
 <!--row:websites-->
 <tr>
 <td width="130"><code>websites</code></td>
-<td><ul><li><a href="https://oceanofpdf.com">oceanofpdf.com</a></li><li><a href="https://pudding.cool">pudding.cool</a></li></ul></td>
+<td><ul><li><a href="https://pudding.cool">pudding.cool</a></li></ul></td>
 </tr>
 </table>
 
