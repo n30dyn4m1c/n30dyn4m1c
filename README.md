@@ -318,7 +318,7 @@ These systems are built for student, staff and financial records, so their code 
 <!--row:movies-->
 <tr>
 <td width="130"><code>movies</code></td>
-<td><ul><li>Rush (2013)</li><li>Inception (2010)</li><li>Lord of the Rings Trilogy</li><li>The Hobbit Trilogy</li><li>Star Wars Trilogies</li><li>Kung Fu Hustle (2004)</li><li>Kill Bill 1 (2003)</li><li>Kill Bill 2 (2004)</li><li>Scarface (1983)</li><li>Oppenheimer (2023)</li></ul></td>
+<td><ul><li>Rush (2013)</li><li>Inception (2010)</li><li>Lord of the Rings Trilogy</li><li>The Hobbit Trilogy</li><li>Star Wars Trilogies</li><li>Kung Fu Hustle (2004)</li><li>Kill Bill 1 (2003)</li><li>Kill Bill 2 (2004)</li><li>Scarface (1983)</li><li>Oppenheimer (2023)</li><li>The Wild Robot (2024)</li></ul></td>
 </tr>
 <!--row:comedians-->
 <tr>

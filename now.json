@@ -111,7 +111,8 @@
       { "name": "Kill Bill 1", "year": 2003 },
       { "name": "Kill Bill 2", "year": 2004 },
       { "name": "Scarface", "year": 1983 },
-      { "name": "Oppenheimer", "year": 2023 }
+      { "name": "Oppenheimer", "year": 2023 },
+      { "name": "The Wild Robot", "year": 2024 }
     ],
     "comedians": [
       { "name": "Dave Chappelle", "known_for": ["stand-up"] },
