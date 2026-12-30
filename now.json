@@ -1,5 +1,6 @@
 {
   "exploring": [
+    { "name": "SOCMINT via Meta AI", "since": "2026-12-30" },
     { "name": "Gemini Neon on Antigravity CLI (agy)", "since": "2026-12-21" },
     { "name": "Claude Opus 5.6", "since": "2026-12-22" },
     { "name": "Claude Sonnet 5.6", "since": "2026-12-22" },
