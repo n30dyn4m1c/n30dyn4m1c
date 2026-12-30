@@ -1,6 +1,14 @@
 {
   "exploring": [
     { "name": "SOCMINT via Meta AI", "since": "2026-12-30" },
+    { "name": "Claude Duet on Android", "since": "2026-12-28" },
+    { "name": "Antigravity on Android", "since": "2026-12-28" },
+    { "name": "Claude Parallel Sessions", "since": "2026-12-28" },
+    { "name": "Antigravity app for inspecting webpages", "since": "2026-12-28" },
+    { "name": "Claude models in Gemini Plan for Antigravity", "since": "2026-12-28" },
+    { "name": "Antigravity and Google Cloud Run", "since": "2026-12-28" },
+    { "name": "Gemini Helium", "since": "2026-12-28" },
+    { "name": "Game design with Claude with Antigravity + Godot + Blender", "since": "2026-12-28" },
     { "name": "Gemini Neon on Antigravity CLI (agy)", "since": "2026-12-21" },
     { "name": "Claude Opus 5.6", "since": "2026-12-22" },
     { "name": "Claude Sonnet 5.6", "since": "2026-12-22" },
