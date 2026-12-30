@@ -1,5 +1,6 @@
 {
   "exploring": [
+    { "name": "SOCMINT via Meta AI", "since": "2026-12-30" },
     { "name": "Claude Duet on Android", "since": "2026-12-28" },
     { "name": "Antigravity on Android", "since": "2026-12-28" },
     { "name": "Claude Parallel Sessions", "since": "2026-12-28" },
