@@ -149,16 +149,16 @@ These systems are built for student, staff and financial records, so their code 
 <!--row:weather-->
 <tr>
 <td width="130"><code>port moresby</code></td>
-<td>30&deg;C &middot; overcast &middot; 71% RH &middot; wind 5 km/h</td>
+<td>29&deg;C &middot; drizzle &middot; 74% RH &middot; wind 11 km/h</td>
 </tr>
 <!--row:markets-->
 <tr>
 <td width="130"><code>markets</code></td>
-<td><img alt="XAUUSD $3,577.32 ▲ 1.55%" src="https://img.shields.io/badge/XAUUSD-%243%2C577.32%20%E2%96%B2%201.55%25-00FFCC?style=flat-square&amp;labelColor=0D0221" />&nbsp;<img alt="BTCUSD $49,257 ▼ 1.38%" src="https://img.shields.io/badge/BTCUSD-%2449%2C257%20%E2%96%BC%201.38%25-FF00CC?style=flat-square&amp;labelColor=0D0221" /></td>
+<td><img alt="XAUUSD $3,576.43 ▼ 0.19%" src="https://img.shields.io/badge/XAUUSD-%243%2C576.43%20%E2%96%BC%200.19%25-FF00CC?style=flat-square&amp;labelColor=0D0221" />&nbsp;<img alt="BTCUSD $49,120 ▼ 4.19%" src="https://img.shields.io/badge/BTCUSD-%2449%2C120%20%E2%96%BC%204.19%25-FF00CC?style=flat-square&amp;labelColor=0D0221" /></td>
 </tr>
 </table>
 
-<sub>last sync &middot; 01 Jan 2027 &middot; 09:50 GMT+10</sub>
+<sub>last sync &middot; 01 Jan 2027 &middot; 15:57 GMT+10</sub>
 
 <!-- NOW:END -->
 
